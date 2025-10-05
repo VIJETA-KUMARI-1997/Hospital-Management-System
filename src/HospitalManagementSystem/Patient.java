@@ -53,7 +53,7 @@ public class Patient
 
     public void viewPatients()
     {
-        String query = "select * from patients";
+        String query = "select * from patient";
         try
         {
             PreparedStatement preparedStatement = connection.prepareStatement(query);
